@@ -13,7 +13,14 @@
         font-size: 12px;
         font-family: sans-serif;
       }
-
+      .topcontainer {
+        display: flex;
+      }
+      .topcontainer div {
+          margin: 0px;
+          padding: 5px;
+          font-size: 10px;
+      }
       .container div {
         margin: 10px;
         padding: 20px;
@@ -72,14 +79,19 @@
   </head>
 
   <body>
-    <div>
-      <h2>Volunteer Finder | Home | Opportunities | About | Login | Sign Up</h2>
+    <div class="topcontainer">
+      <h1>Volunteer Finder</h1>
+      <h1><a href="https://gc3640-cloud.github.io/SWEN-HTML/login.html">Home</a></h1>
+      <h1><a href="https://gc3640-cloud.github.io/SWEN-HTML/login.html">Opportunities</a></h1>
+      <h1><a href="https://gc3640-cloud.github.io/SWEN-HTML/login.html">About</a></h1>
+      <h1><a href="https://gc3640-cloud.github.io/SWEN-HTML/login.html">Login</a></h1>
+      <h1><a href="https://gc3640-cloud.github.io/SWEN-HTML/login.html">Sign Up</a></h1>
     </div>
 
     <div class="container" style="border-radius: 10px;">
       <h1>Login</h1>
-      <div>Username/Email</div>
-      <div>Password</div>
+      <div><input type="text" placeholder="Username/Email"></div>
+      <div><input type="text" placeholder="Password"></div>
       <div style="background-color: #5b9fa4;">Login</div>
       <p><a href="#" style="color: black;">Forgot Password?</a></p>
       <!-- <div><input type="text" value="Email"></div>
