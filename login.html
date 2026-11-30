@@ -5,6 +5,11 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <style>
+      .field {
+        width: 550px;
+        height: 30px;
+        box-sizing: border-box;
+      }
       div {
         padding: 8px;
         border: 1px solid black;
@@ -13,13 +18,10 @@
         font-size: 12px;
         font-family: sans-serif;
       }
-      .topcontainer {
-        display: flex;
-      }
-      .topcontainer div {
-          margin: 0px;
-          padding: 5px;
-          font-size: 10px;
+      .topcontainer{
+      	display: flex;
+        justify-content: space-between;
+        align-items: center;
       }
       .container div {
         margin: 10px;
@@ -90,8 +92,8 @@
 
     <div class="container" style="border-radius: 10px;">
       <h1>Login</h1>
-      <div><input type="text" placeholder="Username/Email"></div>
-      <div><input type="text" placeholder="Password"></div>
+      <div><input type="text" placeholder="Username/Email" class="field"></div>
+      <div><input type="text" placeholder="Password" class="field"></div>
       <div style="background-color: #5b9fa4;">Login</div>
       <p><a href="#" style="color: black;">Forgot Password?</a></p>
       <!-- <div><input type="text" value="Email"></div>
