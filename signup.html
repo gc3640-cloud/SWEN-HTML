@@ -2,21 +2,55 @@
 <html>
   <head>
     <title>Volunteer Finder</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <style>
+      html, body {
+        margin: 0;
+        width: 100%;
+        min-height: 100vh;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
       div {
         padding: 8px;
         border: 1px solid black;
         text-align: center;
-        margin-bottom: 50px
+        margin-bottom: 50px;
         font-size: 12px;
         font-family: sans-serif;
       }
+
+      .container {
+        width: 100%;
+      }
+
       .container div {
         margin: 10px;
         padding: 20px;
         font-size: 20px;
         text-align: center;
         border-radius: 10px;
+      }
+
+      @media (max-width: 600px) {
+        h2 {
+          font-size: 14px;
+        }
+
+        .container {
+          margin: 0;
+          padding: 10px;
+          min-height: 85vh;
+        }
+
+        .container div {
+          padding: 20px;
+          font-size: 18px;
+        }
       }
     </style>
 
