@@ -1,40 +1,92 @@
 <!DOCTYPE html>
 <html>
-<head>
-<title>Volunteer Finder</title>
-<style>
-div {
-  padding:8px;
-  border: 1px solid black;
-  text-align: center;
-  margin-bottom: 50px;
-  font-size: 12px;
-  font-family: sans-serif;
-}
-.container div {
-  margin: 10px;
-  padding: 20px;
-  font-size: 20px;
-  text-align: center;
-  border-radius: 10px;
-}
-</style>
-</head>
-<body>
+  <head>
+    <title>Volunteer Finder</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<div>
-  <h2>Volunteer Finder | Home | Opportunities | About | Login | Sign Up</h2>
-</div>
-<div class="container" style="border-radius: 10px;">
-  <h1>Login</h1>
-  <div>Username/Email</div>
-  <div>Password</div>
-  <div style="background-color: #5b9fa4;">Login</div>
-  <p><a href="#" style="color: black;">Forgot Password?</a></p>
-  <!-- <div><input type="text" value="Email"></div>
-  <div><input type="password" value="Password"></div>
-  <div style="background-color: #5b9fa4;"><input type="submit" value="Login"></div> -->
-</div>
+    <style>
+      div {
+        padding: 8px;
+        border: 1px solid black;
+        text-align: center;
+        margin-bottom: 50px;
+        font-size: 12px;
+        font-family: sans-serif;
+      }
 
-</body>
+      .container div {
+        margin: 10px;
+        padding: 20px;
+        font-size: 20px;
+        text-align: center;
+        border-radius: 10px;
+      }
+
+      @media (max-width: 600px) {
+        html, body {
+          margin: 0;
+          width: 100%;
+          min-height: 100vh;
+        }
+
+        * {
+          box-sizing: border-box;
+        }
+
+        body {
+          display: flex;
+          flex-direction: column;
+        }
+
+        h2 {
+          font-size: 16px;
+        }
+
+        body > div:first-child {
+          margin-bottom: 20px;
+          padding: 15px;
+        }
+
+        .container {
+          width: 100%;
+          flex: 1;
+          margin-bottom: 0;
+          padding: 30px 15px;
+        }
+
+        .container h1 {
+          font-size: 32px;
+          margin-bottom: 40px;
+        }
+
+        .container div {
+          margin: 20px 10px;
+          padding: 30px;
+          font-size: 20px;
+        }
+
+        .container p {
+          font-size: 16px;
+          margin-top: 30px;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <div>
+      <h2>Volunteer Finder | Home | Opportunities | About | Login | Sign Up</h2>
+    </div>
+
+    <div class="container" style="border-radius: 10px;">
+      <h1>Login</h1>
+      <div>Username/Email</div>
+      <div>Password</div>
+      <div style="background-color: #5b9fa4;">Login</div>
+      <p><a href="#" style="color: black;">Forgot Password?</a></p>
+      <!-- <div><input type="text" value="Email"></div>
+      <div><input type="password" value="Password"></div>
+      <div style="background-color: #5b9fa4;"><input type="submit" value="Login"></div> -->
+    </div>
+  </body>
 </html>
