@@ -54,6 +54,36 @@
                 color: gray;
                 font-size: 14px;
             }
+            @media (max-width: 600px) {
+                h2 {
+                  font-size: 16px;
+                }
+        
+                .container {
+                  padding: 10px;
+                }
+        
+                .container div {
+                  padding: 10px;
+                  font-size: 20px;
+                }
+        
+                table {
+                  width: 100%;
+                  table-layout: fixed;
+                  border-spacing: 8px;
+                }
+        
+                td {
+                  padding: 25px 8px;
+                  font-size: 16px;
+                  overflow-wrap: anywhere;
+                }
+                .container:last-child {
+                  
+                  min-height: 65vh;
+              }
+    }
         </style>
     </head>
     <body>
@@ -88,13 +118,13 @@
                     </div>
 
                     <h3>Username</h3>
-                    <div class="field">Username1</div>
+                    <input type=text>
 
                     <h3>Email Address</h3>
-                    <div class="field">example1@email.com</div>
+                    <input type=text>
 
                     <h3>Location</h3>
-                    <div class="field">Rochester, NY</div>
+                    <input type=text>
 
                     <h3>Interests</h3>
 
