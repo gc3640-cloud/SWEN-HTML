@@ -55,35 +55,47 @@
                 font-size: 14px;
             }
             @media (max-width: 600px) {
-                h2 {
-                  font-size: 16px;
-                }
-        
-                .container {
-                  padding: 10px;
-                }
-        
-                .container div {
-                  padding: 10px;
-                  font-size: 20px;
-                }
-        
-                table {
-                  width: 100%;
-                  table-layout: fixed;
-                  border-spacing: 8px;
-                }
-        
-                td {
-                  padding: 25px 8px;
-                  font-size: 16px;
-                  overflow-wrap: anywhere;
-                }
-                .container:last-child {
-                  
-                  min-height: 65vh;
+              html, body {
+                margin: 0;
+                width: 100%;
+                min-height: 100vh;
               }
-    }
+
+              * {
+                box-sizing: border-box;
+              }
+              body {
+                display: flex;
+                flex-direction: column;
+              }
+              h2 {
+                font-size: 16px;
+              }
+
+              .container {
+                padding: 10px;
+              }
+
+              .container div {
+                padding: 10px;
+                font-size: 20px;
+              }
+
+              table {
+                width: 100%;
+                table-layout: fixed;
+                border-spacing: 8px;
+              }
+
+              td {
+                padding: 25px 8px;
+                font-size: 16px;
+                overflow-wrap: anywhere;
+              }
+              .container:last-child {
+
+                min-height: 65vh;
+              }
         </style>
     </head>
     <body>
