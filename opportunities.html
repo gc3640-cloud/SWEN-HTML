@@ -51,15 +51,6 @@
         justify-content: space-between;
         align-items: center;
       }
-      html, body {
-        margin: 0;
-        width: 100%;
-        min-height: 100vh;
-      }
-
-      * {
-        box-sizing: border-box;
-      }
 
       div {
         padding: 8px;
@@ -69,7 +60,16 @@
         font-size: 12px;
         font-family: sans-serif;
       }
+    @media (max-width: 600px) {
+      html, body {
+        margin: 0;
+        width: 100%;
+        min-height: 100vh;
+      }
 
+      * {
+        box-sizing: border-box;
+      }
       .container {
         width: 100%;
       }
@@ -95,8 +95,6 @@
         background-color: #eaf5ef;
         font-size: 12px;
       }
-
-      @media (max-width: 600px) {
         h2 {
           font-size: 16px;
         }
