@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Volunteer Finder</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+      .field {
+        width: 300px;
+        height: 30px;
+      }
+      .topcontainer{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+      html, body {
+        margin: 0;
+        width: 100%;
+        min-height: 100vh;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      div {
+        padding: 8px;
+        border: 1px solid black;
+        text-align: center;
+        margin-bottom: 10px;
+        font-size: 12px;
+        font-family: sans-serif;
+      }
+
+      .container {
+        width: 100%;
+      }
+
+      .container div {
+        margin: 10px;
+        padding: 10px;
+        font-size: 10px;
+        border-radius: 10px;
+      }
+
+      table {
+        width: 100%;
+        border-spacing: 10px;
+        font-family: sans-serif;
+      }
+
+      td {
+        border: 1px solid black;
+        border-radius: 0;
+        padding: 20px;
+        text-align: center;
+        background-color: #eaf5ef;
+        font-size: 12px;
+      }
+
+      @media (max-width: 600px) {
+        h2 {
+          font-size: 16px;
+        }
+
+        .container {
+          padding: 10px;
+        }
+
+        .container div {
+          padding: 10px;
+          font-size: 20px;
+        }
+
+        table {
+          width: 100%;
+          table-layout: fixed;
+          border-spacing: 8px;
+        }
+
+        td {
+          padding: 25px 2px;
+          font-size: 16px;
+          overflow-wrap: anywhere;
+        }
+        .container:last-child {
+          
+          min-height: 65vh;
+      }
+    }
+    </style>
+  </head>
+
+  <body>
+    <div class="topcontainer">
+      <h2>Volunteer Finder</h2>
+      <h2><a href="https://gc3640-cloud.github.io/SWEN-HTML/home.html">Home</a></h2>
+      <h2><a href="https://gc3640-cloud.github.io/SWEN-HTML/opportunities.html">Opportunities</a></h2>
+      <h2><a href="https://gc3640-cloud.github.io/SWEN-HTML/profile.html">Profile</a></h2>
+      <h2><a href="https://gc3640-cloud.github.io/SWEN-HTML/login.html">Login</a></h2>
+      <h2><a href="https://gc3640-cloud.github.io/SWEN-HTML/signup.html">Sign Up</a></h2>
+    </div>
+
+    <div class="container">
+      <div style="background-color: #5b9fa4;">
+        <a href="https://gc3640-cloud.github.io/SWEN-HTML/search.html">Back To Search</a>
+      </div>
+      <table>
+        <tr>
+        <td style="background-color: white;">
+            organization image
+        </td>
+        <td style="background-color: white;">
+            <h2>Parkway Cleanup</h2>
+            <br>
+            <p>
+                Rochester greenway<br>
+                📍 Rochester, NY<br>
+                📅 Sat, Oct 12 - 4 Hours<br>
+                🌲 Environmental
+            </p>
+        </td>
+        </tr>
+      </table>
+      <div style="background-color: #5b9fa4;">
+        <u>Sign up to volunteer</u>
+      </div>
+    </div>
+
+    <div class="container">
+      <table>
+        <tr>
+        <td style="background-color: white;">
+            <b>Description</b>
+            <br>
+            <p>Help keep our parks clean and beautiful! Volunteers will clean up litter, remove invasive species, and help maintain the trails.</p>
+            <br>
+            <b>What to Expect</b>
+            <ul>
+                <li>Meet at the main entrance</li>
+                <li>Tools and gloves provided</li>
+                <li>Wear comfortable clothes</li>
+                <li>All skill levels welcome</li>
+            </ul>
+        </td>
+        <td style="background-color: white;">
+            <b>Organization</b>
+            <br>
+            <p style="border: 1px solid black; padding: 24px 24px; margin: auto;">organization image</p>
+            <br>
+            <b>Rochester Greenway</b>
+            <br>
+            <p>We will create a cleaner and healthier environemnent together with our community</p>
+        </td>
+        </tr>
+      </table>
+    </div>
+
+  </body>
+</html>
