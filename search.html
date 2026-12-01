@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Volunteer Finder</title>
+        <style>
+            .field {
+                width: 300px;
+                height: 30px;
+                box-sizing: border-box;
+            }
+            .topcontainer{
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+            }
+           	.oppcontainer {
+                display: flex;
+                align-items: center;
+                padding: 10px 20px;
+                margin: 20px 0px;
+            }
+            .itemscontainer {
+            	align-items: center;
+                justify-content: center;
+                margin: 0px 15px;
+            }
+            div {
+                padding: 10px;
+                border: 1px solid black;
+                text-align: center;
+                font-size: 12px;
+                font-family: sans-serif;
+            }
+            table {
+                width: 100%;
+                border-collapse: collapse;
+                font-family: sans-serif;
+            }
+            td {
+                border: 1px solid black;
+                padding: 20px;
+                vertical-align: top;
+            }
+            .sidebar {
+                width: 30%;
+            }
+            .sidebar div {
+                margin: 10px 0;
+                padding: 5px;
+                font-size: 12px;
+            }
+            .profile-picture {
+                width: 100px;
+                height: 100px;
+                border-radius: 50%;
+                line-height: 100px;
+                margin: 0px 10px;
+            }
+            .field {
+                padding: 12px;
+                border-radius: 5px;
+                text-align: left;
+                color: gray;
+                font-size: 14px;
+            }
+            @media (max-width: 600px) {
+                h2 {
+                  font-size: 16px;
+                }
+        
+                .container {
+                  padding: 10px;
+                }
+        
+                .container div {
+                  padding: 10px;
+                  font-size: 20px;
+                }
+        
+                table {
+                  width: 100%;
+                  table-layout: fixed;
+                  border-spacing: 8px;
+                }
+        
+                td {
+                  padding: 25px 8px;
+                  font-size: 16px;
+                  overflow-wrap: anywhere;
+                }
+                .container:last-child {
+                  
+                  min-height: 65vh;
+              }
+    }
+        </style>
+    </head>
+    <body>
+        <div class="topcontainer">
+          <h2>Volunteer Finder</h1>
+          <h2><a href="https://gc3640-cloud.github.io/SWEN-HTML/home.html">Home</a></h2>
+          <h2><a href="https://gc3640-cloud.github.io/SWEN-HTML/opportunities.html">Opportunities</a></h2>
+          <h2><a href="https://gc3640-cloud.github.io/SWEN-HTML/home.html">About</a></h2>
+          <h2><a href="https://gc3640-cloud.github.io/SWEN-HTML/login.html">Login</a></h2>
+          <h2><a href="https://gc3640-cloud.github.io/SWEN-HTML/signup.html">Sign Up</a></h2>
+        </div>
+
+        <table>
+            <tr>
+                <td class="sidebar">
+					<h3>Interests</h3>
+                    <p>☐ Environment</p>
+                    <p>☐ Animals</p>
+                    <p>☐ Homelessness</p>
+                    <p>☐ Health</p>
+                    <p>☐ Education</p>
+                    <p>☐ Community</p>
+                    <h3>Location</h3>
+                    <input type=text placeholder="Enter Location">
+                    <h3>Date</h3>
+                    <input type=text placeholder="Select date">
+                    <h3>Max hours</h3>
+                    <input type=text placeholder="Enter max hours">
+                    <div style="background-color: #5b9fa4; padding: 15px; border-radius: 10px; font-size: 16px;">
+                     Save Settings
+                    </div>
+                </td>
+
+                <td>
+                   <div class=oppcontainer>
+                   <div class="profile-picture">Profile Picture</div>
+                   <div style="border:0px;" class="itemscontainer">
+                   <h3>Park Cleanup</h3>
+                   Rochester, NY<br><br>
+                   Sat, Oct 12 - 4 hours<br><br>
+                   <h2><a href="https://gc3640-cloud.github.io/SWEN-HTML/details.html">Details</a></h2>
+                   </div>
+                   </div>
+                   <div class=oppcontainer>
+                   <div class="profile-picture">Profile Picture</div>
+                   <div style="border:0px;" class="itemscontainer">
+                   <h3>Animal Shelter Helper</h3>
+                   Rochester, NY<br><br>
+                   2 Hours/Week<br><br>
+                   <h2><a href="https://gc3640-cloud.github.io/SWEN-HTML/details.html">Details</a></h2>
+                   </div>
+                   </div>
+                   <div class=oppcontainer>
+                   <div class="profile-picture">Profile Picture</div>
+                   <div style="border:0px;" class="itemscontainer">
+                   <h3>Food Bank Support</h3>
+                   Rochester, NY<br><br>
+                   Flexible<br><br>
+                   <h2><a href="https://gc3640-cloud.github.io/SWEN-HTML/details.html">Details</a></h2>
+                   </div>
+                   </div>
+                </td>
+            </tr>
+        </table>
+    </body>
+</html>
