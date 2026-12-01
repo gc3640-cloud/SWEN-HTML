@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Volunteer Finder</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+.gridcontainer {
+  display: grid;
+  grid-template-areas:
+    "a1 a2 a3"
+    "a4 a5 a6";
+  gap: 3px;
+  padding: 5px;
+}
+.gridcontainer div {
+  background-color: white;
+  padding: 10px;
+}
+.gridcontainer div.a1 {
+  grid-area: a1;
+  padding: 20px;
+}
+.gridcontainer div.a2 {
+  grid-area: a2;
+  padding: 20px;
+}
+.gridcontainer div.a3 {
+  grid-area: a3;
+  padding: 20px;
+}
+.gridcontainer div.a4 {
+  grid-area: a4;
+  padding: 20px;
+}
+.gridcontainer div.a5 {
+  grid-area: a5;
+  padding: 20px;
+}
+.gridcontainer div.a6 {
+  grid-area: a6;
+  padding: 20px;
+}
+      .field {
+        width: 120px;
+        height: 20px;
+        box-sizing: border-box;
+      }
+      .topcontainer{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+      html, body {
+        margin: 0;
+        width: 100%;
+        min-height: 100vh;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      div {
+        padding: 8px;
+        border: 1px solid black;
+        text-align: center;
+        margin-bottom: 10px;
+        font-size: 12px;
+        font-family: sans-serif;
+      }
+
+      .container {
+        width: 100%;
+      }
+
+      .container div {
+        margin: 10px;
+        padding: 10px;
+        font-size: 10px;
+        border-radius: 10px;
+      }
+
+      table {
+        width: 100%;
+        border-spacing: 10px;
+        font-family: sans-serif;
+      }
+
+      td {
+        border: 1px solid black;
+        border-radius: 10px;
+        padding: 20px;
+        text-align: center;
+        background-color: #eaf5ef;
+        font-size: 12px;
+      }
+
+      @media (max-width: 600px) {
+        h2 {
+          font-size: 16px;
+        }
+
+        .container {
+          padding: 10px;
+        }
+
+        .container div {
+          padding: 10px;
+          font-size: 20px;
+        }
+
+        table {
+          width: 100%;
+          table-layout: fixed;
+          border-spacing: 8px;
+        }
+
+        td {
+          padding: 25px 8px;
+          font-size: 16px;
+          overflow-wrap: anywhere;
+        }
+        .container:last-child {
+          
+          min-height: 65vh;
+      }
+    }
+    </style>
+  </head>
+
+  <body>
+    <div class="topcontainer">
+      <h2>Volunteer Finder</h1>
+      <h2><a href="https://gc3640-cloud.github.io/SWEN-HTML/home.html">Home</a></h2>
+      <h2><a href="https://gc3640-cloud.github.io/SWEN-HTML/opportunities.html">Opportunities</a></h2>
+      <h2><a href="https://gc3640-cloud.github.io/SWEN-HTML/home.html">About</a></h2>
+      <h2><a href="https://gc3640-cloud.github.io/SWEN-HTML/login.html">Login</a></h2>
+      <h2><a href="https://gc3640-cloud.github.io/SWEN-HTML/signup.html">Sign Up</a></h2>
+    </div>
+
+    <div class="container" style="background-color: #ebebeb;">
+      <div style="width: 100px; height: 100px; border-radius: 50%; margin: auto;">
+        <p> Site logo</p>
+      </div>
+        <h1>Find meaningful <br> volunteer opportunities<br></h1>
+        <p>Connect with local organizations and make a difference in your community</p>
+        <div class="topcontainer">
+        	<div><input type="text" placeholder="Search" class="field"></div>
+            <div><input type="text" placeholder="Location" class="field"></div>
+            <div><a href="https://gc3640-cloud.github.io/SWEN-HTML/search.html">Search</a></div>
+        </div>
+    </div>
+    <h1 style="font-family: sans-serif;">Popular Categories</h1>
+    <div class=gridcontainer style="font-family: sans-serif;border: 0px;">
+      <div style="font-family: sans-serif;border: 0px;" class=a1>
+      <div style="width: 50px; height: 50px; border-radius: 50%; margin: auto;">
+      <p> image </p>
+      </div>
+      <a href="https://gc3640-cloud.github.io/SWEN-HTML/search.html">Animals</a> 
+      </div>
+      <div style="font-family: sans-serif;border: 0px;" class=a2>
+      <div style="width: 50px; height: 50px; border-radius: 50%; margin: auto;">
+      <p> image </p>
+      </div>
+      <a href="https://gc3640-cloud.github.io/SWEN-HTML/search.html">Environment</a>
+      </div>
+      <div style="font-family: sans-serif;border: 0px;" class=a3>
+      <div style="width: 50px; height: 50px; border-radius: 50%; margin: auto;">
+      <p> image </p>
+      </div>
+      <a href="https://gc3640-cloud.github.io/SWEN-HTML/search.html">Community</a>
+      </div>
+      <div style="font-family: sans-serif;border: 0px;" class=a4>
+      <div style="width: 50px; height: 50px; border-radius: 50%; margin: auto;">
+      <p> image </p>
+      </div>
+      <a href="https://gc3640-cloud.github.io/SWEN-HTML/search.html">Homelessness</a> 		</div>
+      <div style="font-family: sans-serif;border: 0px;" class=a5>
+      <div style="width: 50px; height: 50px; border-radius: 50%; margin: auto;">
+      <p> image </p>
+      </div>
+      <a href="https://gc3640-cloud.github.io/SWEN-HTML/search.html">Education</a>
+      </div>
+      <div style="font-family: sans-serif;border: 0px;" class=a6>
+      <div style="width: 50px; height: 50px; border-radius: 50%; margin: auto;">
+      <p> image </p> </div>
+      <a href="https://gc3640-cloud.github.io/SWEN-HTML/search.html">Health</a>
+      </div>
+    </div>
